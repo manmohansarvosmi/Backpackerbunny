@@ -7,15 +7,15 @@ export const circleDestinations = [
   { name: "Jibhi", img: "/images/Himalayn_National_Park_01-300x169.jpg", link: "/contact-us" },
   { name: "Tirthan Valley", img: "/images/tirthan-valley-min-300x200.avif", link: "/contact-us" },
   { name: "Shimla", img: "/images/531957519Ridge_Main-300x200.jpg", link: "/shimla-manali-expedition" },
-  { name: "Spiti Valley", img: "/images/Spiti_River_Kaza_Himachal_Jun18_D72_7232-300x200.jpg", link: "/contact-us" },
+  { name: "Spiti Valley", img: "/images/winter-spiti-key-monastery.jpg", link: "/winter-spiti" },
   { name: "Leh", img: "/images/Tracing_the_History_of_Leh_Uttarakhand_to_Leh_Bike_Route_via_Manali-300x300.webp", link: "/zanskar-valley-gonbo-rangjon" },
   { name: "Chandratal", img: "/images/view-of-chandertaal-from-300x186.jpg", link: "/manali-chandratal" },
   { name: "Shangarh", img: "/images/Himalayn_National_Park_01-300x169.jpg", link: "/contact-us" },
   { name: "Dharamshala", img: "/images/Dharamshalas-HPCA-Stadium.-1-300x169.webp", link: "/contact-us" },
   { name: "Dalhousie", img: "/images/2359a441-snow-covered-dalhousie-300x225.jpg", link: "/shimla-manali-expedition" },
   { name: "McLeod Ganj", img: "/images/mcleodganj-triund-kangra-himachal-pradesh-2-attr-hero.jpg", link: "/contact-us" },
-  { name: "Chitkul", img: "/images/Bridge_over_the_Baspa_River-300x201.jpg", link: "/contact-us" },
-  { name: "Sangla", img: "/images/Bridge_over_the_Baspa_River-300x201.jpg", link: "/contact-us" },
+  { name: "Chitkul", img: "/images/winter-spiti-chitkul.jpg", link: "/winter-spiti" },
+  { name: "Sangla", img: "/images/winter-spiti-chicham-bridge.jpg", link: "/winter-spiti" },
   { name: "Jispa", img: "/images/sarchu-hero-300x185.jpg", link: "/Manali-Jispa" },
   { name: "Sarchu", img: "/images/sarchu-hero-300x185.jpg", link: "/contact-us" }
 ];

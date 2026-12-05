@@ -1,5 +1,17 @@
 export const trendingDestinations = [
   {
+    name: "Winter Spiti",
+    tag: "7N-6D Expedition",
+    image: "/images/winter-spiti-key-monastery.jpg",
+    link: "/winter-spiti"
+  },
+  {
+    name: "Chitkul & Sangla",
+    tag: "India's Last Village",
+    image: "/images/winter-spiti-chitkul.jpg",
+    link: "/winter-spiti-4x4"
+  },
+  {
     name: "Manali",
     tag: "Valley of Gods",
     image: "https://backpackerbunny.com/wp-content/uploads/2026/04/525127276.jpg",

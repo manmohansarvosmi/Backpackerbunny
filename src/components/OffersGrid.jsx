@@ -30,8 +30,8 @@ export const offerDestinations = [
   },
   {
     name: "Spiti Valley",
-    image: "/images/1550217293_shutterstock_1129297934.jpg.jpg",
-    link: "/contact-us"
+    image: "/images/winter-spiti-key-monastery.jpg",
+    link: "/winter-spiti"
   },
   {
     name: "Leh",
@@ -66,8 +66,8 @@ export const offerDestinations = [
   },
   {
     name: "Chitkul",
-    image: "/images/00253666-839c-48a1-a94d-3609f75a3e05.jpg",
-    link: "/contact-us"
+    image: "/images/winter-spiti-chitkul.jpg",
+    link: "/winter-spiti"
   },
   {
     name: "McLeod Ganj",

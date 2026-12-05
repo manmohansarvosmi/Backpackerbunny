@@ -206,6 +206,8 @@ export default function Footer() {
         <div className="footer-col">
           <h4>Adventure Circuits</h4>
           <ul>
+            <li><Link to="/winter-spiti">Winter Spiti (7N-6D)</Link></li>
+            <li><Link to="/winter-spiti-4x4">Winter Spiti 4×4</Link></li>
             <li><Link to="/manali-chandratal">Chandratal Lake</Link></li>
             <li><Link to="/Manali-Jispa">Baralacha Pass</Link></li>
             <li><Link to="/zanskar-valley-gonbo-rangjon">Zanskar Valley</Link></li>

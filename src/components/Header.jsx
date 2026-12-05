@@ -10,6 +10,18 @@ export const signatureJourneys = [
     link: "/manali-chandratal"
   },
   {
+    name: "Winter Spiti (7N-6D)",
+    tag: "Kalpa · Kaza · Chitkul",
+    icon: "fas fa-snowflake",
+    link: "/winter-spiti"
+  },
+  {
+    name: "Winter Spiti 4×4 Expedition",
+    tag: "4×4 Snow SUV",
+    icon: "fas fa-truck-monster",
+    link: "/winter-spiti-4x4"
+  },
+  {
     name: "Manali-Kasol Circuit",
     tag: "Parvati valley",
     icon: "fas fa-leaf",

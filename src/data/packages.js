@@ -76,6 +76,182 @@ export const packages = [
     ]
   },
   {
+    id: "winter-spiti",
+    slug: "winter-spiti",
+    title: "7N-6D Winter Spiti Expedition",
+    highlight: "Frozen Spiti Circuit",
+    tagline: "Delhi – Kalpa – Nako – Tabo – Dhankar – Kaza – Sangla – Chitkul – Delhi",
+    duration: "6 Days / 7 Nights",
+    nights: "7 Nights / 6 Days",
+    price: "₹19,999",
+    priceNum: 19999,
+    originalPrice: "₹24,999",
+    save: "Offer Price · Save ₹5,000",
+    badge: "Winter Special",
+    cardImage: "/images/winter-spiti-key-monastery.jpg",
+    slides: [
+      "/images/winter-spiti-key-monastery.jpg",
+      "/images/winter-spiti-chicham-bridge.jpg",
+      "/images/winter-spiti-chitkul.jpg"
+    ],
+    tags: [
+      "7 Nights / 6 Days",
+      "Winter Spiti Circuit",
+      "Offer Price ₹19,999",
+      "4×4 Upgrade ₹24,999"
+    ],
+    inclusions: [
+      { icon: "fa-bus", title: "Transport", desc: "Delhi to Delhi round-trip in cozy Tempo Traveller / Mountain Coach (4×4 SUV Expedition option available at ₹24,999)" },
+      { icon: "fa-hotel", title: "Stays", desc: "1 Night Kalpa, 1 Night Tabo, 2 Nights Kaza & 1 Night Sangla in heated stays / homestays" },
+      { icon: "fa-utensils", title: "Meals", desc: "Daily Breakfast & Dinner (MAP Plan) during the expedition" },
+      { icon: "fa-landmark", title: "Monasteries & Villages", desc: "Nako, Tabo, Dhankar, Key, Kibber, Langza, Komic, Hikkim & Gue Monastery" },
+      { icon: "fa-shield-halved", title: "Support", desc: "Experienced local mountain driver, oxygen cylinder, first aid & trip captain" }
+    ],
+    itinerary: [
+      {
+        day: "1st Night",
+        title: "1st Night – Delhi to Kalpa",
+        badge: "Delhi → Kinnaur Valley",
+        desc: "Evening departure from Delhi. Overnight scenic road journey towards the snow-clad Kinnaur Valley."
+      },
+      {
+        day: "1st Day & 2nd Night",
+        title: "1st Day & 2nd Night – Kalpa Sightseeing & Stay",
+        badge: "Kalpa Local + Stay",
+        desc: "Arrive in Kalpa and check in. Explore Kalpa sightseeing including Kinnaur Kailash views, Roghi Village & Suicide Point. Dinner & 2nd night stay in Kalpa."
+      },
+      {
+        day: "2nd Day & 3rd Night",
+        title: "2nd Day & 3rd Night – Kalpa to Tabo via Nako",
+        badge: "Kalpa → Nako → Tabo",
+        desc: "Drive along the Hindustan–Tibet highway via frozen Nako Lake & Nako Village into Spiti Valley. Reach Tabo for dinner & 3rd night stay."
+      },
+      {
+        day: "3rd Day & 4th Night",
+        title: "3rd Day & 4th Night – Tabo Sightseeing & Kaza via Dhankar Monastery",
+        badge: "Tabo → Dhankar → Kaza",
+        desc: "Morning Tabo Monastery sightseeing, then drive to Kaza via cliffside Dhankar Monastery. Check in for dinner & 4th night stay in Kaza."
+      },
+      {
+        day: "4th Day & 5th Night",
+        title: "4th Day & 5th Night – Key, Chicham, Kibber, Langza, Komic & Hikkim",
+        badge: "Spiti High-Altitude Circuit",
+        desc: "Visit Key Monastery, Chicham Bridge & Kibber Monastery. Continue to Langza Village Buddha Statue, Komic (World's Highest Motorable Village) & Hikkim (World's Highest Post Office). 5th night stay in Kaza."
+      },
+      {
+        day: "5th Day & 6th Night",
+        title: "5th Day & 6th Night – Kaza to Sangla via Gue Monastery",
+        badge: "Kaza → Gue → Sangla",
+        desc: "Depart Kaza and stop at Gue Monastery (famous for the 500-year-old preserved mummy) before heading into Sangla Valley. Dinner & 6th night stay in Sangla."
+      },
+      {
+        day: "6th Day & 7th Night",
+        title: "6th Day & 7th Night – Chitkul (India's Last Village) to Delhi",
+        badge: "Sangla → Chitkul → Delhi",
+        desc: "Visit Chitkul, India's Last Village along the Baspa River. Evening 7th night overnight departure back to Delhi."
+      }
+    ],
+    highlights: [
+      "Key Monastery, Tabo, Dhankar & Gue Monasteries",
+      "Chicham Bridge (Asia's highest suspension bridge) & Kibber",
+      "Langza Buddha Statue, Komic & Hikkim World's Highest Post Office",
+      "Chitkul – India's Last Village, Sangla & Kalpa snow peaks"
+    ],
+    tips: [
+      "Winter Gear: Sub-zero temperatures in Spiti — carry thermal layers, heavy down jacket, waterproof gloves & snow boots.",
+      "Acclimatization: Stay hydrated and avoid over-exertion on Day 1–3 as altitude rises steadily.",
+      "4×4 Upgrade: Choose our 7N-6D Winter Spiti 4×4 Expedition (₹24,999) for dedicated 4×4 SUV snow traction."
+    ]
+  },
+  {
+    id: "winter-spiti-4x4",
+    slug: "winter-spiti-4x4",
+    title: "7N-6D Winter Spiti 4×4 Expedition",
+    highlight: "4×4 Snow SUV",
+    tagline: "Delhi – Kalpa – Nako – Tabo – Dhankar – Kaza – Sangla – Chitkul – Delhi",
+    duration: "6 Days / 7 Nights",
+    nights: "7 Nights / 6 Days",
+    price: "₹24,999",
+    priceNum: 24999,
+    originalPrice: "₹29,999",
+    save: "4×4 Expedition · Save ₹5,000",
+    badge: "4×4 Expedition",
+    cardImage: "/images/winter-spiti-chicham-bridge.jpg",
+    slides: [
+      "/images/winter-spiti-chicham-bridge.jpg",
+      "/images/winter-spiti-key-monastery.jpg",
+      "/images/winter-spiti-chitkul.jpg"
+    ],
+    tags: [
+      "7 Nights / 6 Days",
+      "4×4 SUV Expedition",
+      "Winter Spiti",
+      "₹24,999"
+    ],
+    inclusions: [
+      { icon: "fa-car", title: "4×4 Expedition Vehicle", desc: "Dedicated 4×4 SUV (Delhi to Delhi) built for winter snow & black ice terrain" },
+      { icon: "fa-hotel", title: "Stays", desc: "1 Night Kalpa, 1 Night Tabo, 2 Nights Kaza & 1 Night Sangla in heated stays / homestays" },
+      { icon: "fa-utensils", title: "Meals", desc: "Daily Breakfast & Dinner (MAP Plan) throughout the expedition" },
+      { icon: "fa-landmark", title: "All Permits & Sightseeing", desc: "Nako, Tabo, Dhankar, Key, Chicham, Kibber, Langza, Komic, Hikkim, Gue & Chitkul" },
+      { icon: "fa-shield-halved", title: "Safety", desc: "Expert winter 4×4 expedition driver, oxygen cylinder, snow chains & first aid kit" }
+    ],
+    itinerary: [
+      {
+        day: "1st Night",
+        title: "1st Night – Delhi to Kalpa",
+        badge: "Delhi → Kinnaur Valley",
+        desc: "Evening 4×4 Expedition departure from Delhi. Overnight drive into the snow-covered Kinnaur mountains."
+      },
+      {
+        day: "1st Day & 2nd Night",
+        title: "1st Day & 2nd Night – Kalpa Sightseeing & Stay",
+        badge: "Kalpa Local + Stay",
+        desc: "Arrive in Kalpa, check in, and head out for Kalpa sightseeing (Kinnaur Kailash vistas, Roghi Village & Suicide Point). Dinner & 2nd night stay in Kalpa."
+      },
+      {
+        day: "2nd Day & 3rd Night",
+        title: "2nd Day & 3rd Night – Kalpa to Tabo via Nako",
+        badge: "Kalpa → Nako → Tabo",
+        desc: "4×4 winter drive from Kalpa to Tabo via Nako Lake. Witness dramatic snow-covered gorges along the Spiti River. Dinner & 3rd night stay in Tabo."
+      },
+      {
+        day: "3rd Day & 4th Night",
+        title: "3rd Day & 4th Night – Tabo Sightseeing & Kaza via Dhankar Monastery",
+        badge: "Tabo → Dhankar → Kaza",
+        desc: "Morning Tabo Monastery sightseeing, then drive to Kaza via scenic Dhankar Monastery. Check in for dinner & 4th night stay in Kaza."
+      },
+      {
+        day: "4th Day & 5th Night",
+        title: "4th Day & 5th Night – Key, Chicham, Kibber, Langza, Komic & Hikkim",
+        badge: "Spiti High-Altitude 4×4 Loop",
+        desc: "Visit Key Monastery, Chicham Bridge & Kibber Monastery. Drive in 4×4 up to Langza Buddha Statue, Komic (World's Highest Motorable Village) & Hikkim (World's Highest Post Office). 5th night stay in Kaza."
+      },
+      {
+        day: "5th Day & 6th Night",
+        title: "5th Day & 6th Night – Kaza to Sangla via Gue Monastery",
+        badge: "Kaza → Gue → Sangla",
+        desc: "Drive from Kaza to Sangla Valley via Gue Monastery. Check in for dinner & 6th night stay in Sangla."
+      },
+      {
+        day: "6th Day & 7th Night",
+        title: "6th Day & 7th Night – Chitkul (India's Last Village) to Delhi",
+        badge: "Sangla → Chitkul → Delhi",
+        desc: "Explore Chitkul, India's Last Village by the frozen Baspa River, followed by 7th night overnight drive back to Delhi."
+      }
+    ],
+    highlights: [
+      "Dedicated 4×4 SUV built for deep winter snow & ice roads",
+      "Key, Tabo, Dhankar, Kibber & Gue Monasteries",
+      "Langza Buddha Statue, Komic & Hikkim Highest Post Office",
+      "Chicham Bridge, Nako Lake, Kalpa, Sangla & Chitkul"
+    ],
+    tips: [
+      "Winter Gear: Carry thermals, windproof down jacket, polarized sunglasses & waterproof snow boots.",
+      "Cash & Network: Carry cash from Kaza/Reckong Peo; BSNL/Jio work best in upper Spiti.",
+      "4×4 Comfort: Small group 4×4 seating ensures faster travel and access to snowy viewpoints."
+    ]
+  },
+  {
     id: "manali-kasol-circuit",
     slug: "manali-kasol-circuit",
     title: "3D-4N Manali-Kasol Circuit",
