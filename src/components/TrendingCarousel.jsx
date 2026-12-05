@@ -3,16 +3,10 @@ import { Link } from "react-router-dom";
 
 export const trendingCards = [
   {
-    title: "Winter Spiti (7N-6D)",
+    title: "Winter Spiti 4×4 Expedition",
     price: "Offer ₹19,999",
     image: "/images/winter-spiti-key-monastery.jpg",
     link: "/winter-spiti"
-  },
-  {
-    title: "Winter Spiti 4×4 Expedition",
-    price: "Starting ₹24,999",
-    image: "/images/winter-spiti-chicham-bridge.jpg",
-    link: "/winter-spiti-4x4"
   },
   {
     title: "Chandratal",

@@ -1,6 +1,6 @@
 export const trendingDestinations = [
   {
-    name: "Winter Spiti",
+    name: "Winter Spiti 4×4",
     tag: "7N-6D Expedition",
     image: "/images/winter-spiti-key-monastery.jpg",
     link: "/winter-spiti"
@@ -9,7 +9,7 @@ export const trendingDestinations = [
     name: "Chitkul & Sangla",
     tag: "India's Last Village",
     image: "/images/winter-spiti-chitkul.jpg",
-    link: "/winter-spiti-4x4"
+    link: "/winter-spiti"
   },
   {
     name: "Manali",

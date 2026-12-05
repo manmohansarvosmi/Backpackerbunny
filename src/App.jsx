@@ -50,8 +50,8 @@ export default function App() {
             <Route path="/winter-spiti" element={<PackagePage packageSlug="winter-spiti" />} />
             <Route path="/spiti-valley" element={<PackagePage packageSlug="winter-spiti" />} />
             <Route path="/7n-6d-winter-spiti" element={<PackagePage packageSlug="winter-spiti" />} />
-            <Route path="/winter-spiti-4x4" element={<PackagePage packageSlug="winter-spiti-4x4" />} />
-            <Route path="/winter-spiti-4x4-expedition" element={<PackagePage packageSlug="winter-spiti-4x4" />} />
+            <Route path="/winter-spiti-4x4" element={<PackagePage packageSlug="winter-spiti" />} />
+            <Route path="/winter-spiti-4x4-expedition" element={<PackagePage packageSlug="winter-spiti" />} />
 
             <Route path="/manali-kasol-circuit" element={<PackagePage packageSlug="manali-kasol-circuit" />} />
             <Route path="/manali-kasol-circuit.php" element={<PackagePage packageSlug="manali-kasol-circuit" />} />
