@@ -1,0 +1,38 @@
+Options +FollowSymLinks -MultiViews
+RewriteEngine On
+
+# 404 Error Document: Redirect all missing pages to the homepage
+ErrorDocument 404 /
+
+# -----------------------------------
+# 🔥 Homepage
+# -----------------------------------
+DirectoryIndex index.php
+
+# -----------------------------------
+# 🔥 Redirect .php → clean URL (SEO)
+# -----------------------------------
+RewriteCond %{THE_REQUEST} \s/+(.*)\.php[\s?] [NC]
+RewriteRule ^ %1 [R=301,L]
+
+# -----------------------------------
+# 🔥 Load clean URL → .php internally
+# -----------------------------------
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}.php -f
+RewriteRule ^(.*)$ $1.php [L]
+
+# -----------------------------------
+# 🔥 /Home → homepage
+# -----------------------------------
+RewriteRule ^Home/?$ / [R=301,L]
+
+# -----------------------------------
+# 🔥 Uploads → Images
+# -----------------------------------
+RewriteRule ^wp-content/uploads/[0-9]{4}/[0-9]{2}/(.*)$ /images/$1 [R=301,L]
+
+# -----------------------------------
+# 🔒 Security
+# -----------------------------------
+Options -Indexes
